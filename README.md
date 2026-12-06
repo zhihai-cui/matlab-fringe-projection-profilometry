@@ -21,7 +21,7 @@ $$
 I(x,y) = A(x,y) + B(x,y)\cos\left(\varphi(x,y)\right)
 $$
 
-其中 $A$ 为背景光强，$B$ 为条纹调制度，$\varphi(x,y)$ 为包含物体高度信息的相位。FPP 的核心问题就是**从单幅或多幅条纹图中把 $\varphi(x,y)$ 解调出来**。
+其中 $A$ 为背景光强，$`B`$ 为条纹调制度，$`\varphi(x,y)`$ 为包含物体高度信息的相位。FPP 的核心问题就是**从单幅或多幅条纹图中把 $\varphi(x,y)$ 解调出来**。
 
 ### 1.2 相位—高度映射
 
@@ -64,7 +64,7 @@ $$
 ### 处理流程
 
 1. 生成 4 幅参考条纹 $I^{\text{ref}}_n = \cos(kx + \delta_n)$
-2. 生成 4 幅变形条纹 $I^{\text{def}}_n = \cos(kx + \varphi_{\text{obj}} + \delta_n)$
+2. 生成 4 幅变形条纹 $`I^{\text{def}}_n = \cos(kx + \delta_n + \varphi_{\text{obj}})`$
 3. 分别用 4 步公式得到包裹相位 $\varphi_w \in (-\pi, \pi]$
 4. 二维相位展开（先按行、再按列做 1D `unwrap`）
 5. 相位差 $\Delta\varphi$，再按 $h = \Delta\varphi / K$ 转高度
