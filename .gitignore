@@ -1,0 +1,14 @@
+# 本地参考实现，不纳入本仓库
+FTP/
+PhaseWare/
+
+# MATLAB 临时文件
+*.asv
+*.autosave
+*.m~
+slprj/
+octave-workspace
+
+# 系统文件
+Thumbs.db
+.DS_Store
